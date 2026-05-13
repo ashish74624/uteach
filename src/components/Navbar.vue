@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import { Menu, X } from 'lucide-vue-next'
-import '../styles/navbar.css'
+import '../styles/navbas.css'
 
 const isMenuOpen = ref(false)
 

@@ -9,10 +9,12 @@
   --text-sm: 0.875rem;
 
   background: var(--color-white);
-  min-width: 309px;
-  width: 309px;
-  padding: var(--space-md);
+    --card-width: 25.75rem;
+  
+   min-width: var(--card-width);
+    width: var(--card-width);
   margin-left: 0.5rem;
+    padding: var(--space-lg);
 
   border-radius: var(--radius-lg);
   box-shadow: 0 2px 20px  rgba(0, 0, 0, 0.12);
@@ -20,11 +22,10 @@
 
 @media (min-width: 768px) {
   .testimonial-card {
-    --card-width: 25.75rem;
-    min-width: var(--card-width);
+   min-width: 420px;
+  width: 420px;
+  padding: var(--space-md);
 
-    padding: var(--space-lg);
-    width: var(--card-width);
   }
 }
 
@@ -51,10 +52,13 @@
 .testimonial-card__name {
   color: var(--color-text-primary);
   font-weight: 600;
+  margin: 0;
   font-size: var(--text-lg);
 }
 
 .testimonial-card__role {
   color: var(--color-muted-secondary);
   font-size: var(--text-sm);
+  margin: 0;
+
 }

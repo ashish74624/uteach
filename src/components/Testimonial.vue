@@ -82,6 +82,7 @@ const tests: TestimonialItem[] = [
           <button
             type="button"
             aria-label="Scroll testimonials left"
+            class="nav__btn"
             @click="scroll('left')"
           >
             <Io5ArrowBackCircleOutline
@@ -92,6 +93,7 @@ const tests: TestimonialItem[] = [
 
           <button
             type="button"
+             class="nav__btn"
             aria-label="Scroll testimonials right"
             @click="scroll('right')"
           >

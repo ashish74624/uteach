@@ -57,6 +57,7 @@
 .aio__list {
   list-style: none;
   margin-bottom: var(--space-lg);
+  padding:0;
 }
 
 .aio__list > * + * {
@@ -94,7 +95,7 @@
 
 @media (min-width: 768px) {
   .aio__title {
-    font-size: var(--text-2xl);
+    font-size: 56px;
   }
   .aio_description {
     display: none;
