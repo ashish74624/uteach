@@ -39,6 +39,7 @@ import '../styles/browserTab.css'
           type="button"
           class="browser__nav-btn"
           aria-label="Go back"
+          :tabindex="-1"
         >
           <IoArrowBack
             class="browser__nav-icon browser__nav-icon--muted"
@@ -50,6 +51,7 @@ import '../styles/browserTab.css'
           type="button"
           class="browser__nav-btn"
           aria-label="Go forward"
+          :tabindex="-1"
         >
           <IoArrowForward
             class="browser__nav-icon"
